@@ -5,3 +5,32 @@
   Created by Aya Emam on 27/01/2026.
   
 */
+"welcome" = "أهلا بعودتك";
+"started" = "ابدا الأن";
+"details" = "اكتب بياناتك";
+"fullName" = "الأسم كامل";
+"phone" = "المحمول";
+"email" = "الإيميل";
+"password" = "الرقم السري";
+"confirmPassword" = "تأكيد الرقم السري";
+"register" = "سجل الآن ";
+"don'tHaveAccount" = "ليس لديك حساب ؟";
+"login" = "تسجيل دخول";
+"changeLanguage" = "English";
+"logOut" = "تسجيل خروج";
+"categories" = "التصنيفات";
+"recommended" = "موصى به لك";
+"settings" = "الإعدادات";
+"language" = "اللغة";
+"change_language" = "تغيير اللغة";
+"account" = "الحساب";
+"logout" = "تسجيل خروج";
+"home" = "الرئيسية";
+"posts" = "المنشورات";
+"loading" = "جاري التحميل ...";
+"Technology" = "التكنولوجيا";
+"Business" = "الأعمال";
+"Health" = "الصحة";
+"Sports" = "الرياضة";
+"Science" = "العلوم";
+"offline_message" = "لا يوجد اتصال بالإنترنت، سوف يتم عرض بيانات محفوظة";

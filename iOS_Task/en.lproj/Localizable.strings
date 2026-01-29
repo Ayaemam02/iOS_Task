@@ -5,3 +5,33 @@
   Created by Aya Emam on 27/01/2026.
   
 */
+
+"welcome" = "Welcome back";
+"started" = "Get Started";
+"details" = "Enter your details";
+"fullName" = "Full Name";
+"phone" = "Phone";
+"email" = "Email";
+"password" = "Password";
+"confirmPassword" = "Confirm Password";
+"register" = "Sign Up";
+"don'tHaveAccount" = "Don't have an account?";
+"login" = "Login";
+"changeLanguage" = "العربية";
+"logOut" = "Log Out";
+"categories" = "Categories";
+"recommended" = "Recommended for you";
+"settings" = "Settings";
+"language" = "Language";
+"change_language" = "Change Language";
+"account" = "Account";
+"logout" = "Logout";
+"home" = "Home";
+"posts" = "Posts";
+"loading" = "Loading...";
+"Technology" = "Technology";
+"Business" = "Business";
+"Health" = "Health";
+"Sports" = "Sports";
+"Science" = "Science";
+"offline_message" = "No internet connection. Showing offline data.";

@@ -13,53 +13,13 @@ struct HomeView: View {
         TabView {
             FirstTabView(authViewModel: authViewModel)
                 .tabItem {
-                    Image(systemName: "house")
-                    Text("Home")
-                }
+                    Label(NSLocalizedString("home", comment: "Home tab title"), systemImage: "house")
+                }.foregroundColor(.orange)
             
-            SecondTabView()
+            SecondTabView(authViewModel: authViewModel)
                 .tabItem {
-                    Label("Posts", systemImage: "list.bullet")
-                }
+                    Label(NSLocalizedString("posts", comment: "Posts tab title"), systemImage: "list.bullet")
+                }.foregroundColor(.orange)
         }
     }
 }
-//import SwiftUI
-//
-//struct HomeView: View {
-//    @ObservedObject var authViewModel: AuthViewModel
-//
-//    var body: some View {
-//        TabView {
-//            // Tab 1
-//            NavigationView {
-//                FirstTabView(authViewModel: authViewModel)
-//                    .navigationTitle("Home")
-//                    .navigationBarItems(trailing:
-//                        NavigationLink(destination: SettingsView(authViewModel: authViewModel)) {
-//                            Image(systemName: "gearshape")
-//                        }
-//                    )
-//            }
-//            .tabItem {
-//                Image(systemName: "house")
-//                Text("Home")
-//            }
-//
-//            // Tab 2
-//            NavigationView {
-//                SecondTabView()
-//                    .navigationTitle("Posts")
-//                    .navigationBarItems(trailing:
-//                        NavigationLink(destination: SettingsView(authViewModel: authViewModel)) {
-//                            Image(systemName: "gearshape")
-//                        }
-//                    )
-//            }
-//            .tabItem {
-//                Label("Posts", systemImage: "list.bullet")
-//            }
-//        }
-//    }
-//}
-//

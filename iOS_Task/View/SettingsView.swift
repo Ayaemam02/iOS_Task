@@ -10,12 +10,11 @@ import SwiftUI
 struct SettingsView: View {
 
     @ObservedObject var authViewModel: AuthViewModel
+    @Environment(\.dismiss) private var dismiss
 
     var body: some View {
         NavigationView {
-            VStack(spacing: 24) {
-
-                // MARK: - Language Section
+            VStack() {
                 VStack(alignment: .leading, spacing: 12) {
                     Text(NSLocalizedString("language", comment: "language"))
                         .font(.headline)
@@ -34,7 +33,6 @@ struct SettingsView: View {
                     }
                 }
 
-                // MARK: - Logout Section
                 VStack(alignment: .leading, spacing: 12) {
                     Text(NSLocalizedString("account", comment: "account"))
                         .font(.headline)
@@ -58,6 +56,21 @@ struct SettingsView: View {
             }
             .padding()
             .navigationTitle(NSLocalizedString("settings", comment: "settings"))
+            .navigationBarTitleDisplayMode(.inline)
+            .navigationBarBackButtonHidden(true)
+                .toolbar {
+                    ToolbarItem(placement: .navigationBarLeading) {
+                        Button(action: {
+                            dismiss()
+                        }) {
+                            Image(systemName: "chevron.left")
+                                .foregroundColor(.orange)
+                                .font(.system(size: 18, weight: .bold))
+                        }
+
+                }
+            }
+
         }
     }
 }

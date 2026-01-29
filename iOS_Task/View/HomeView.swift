@@ -14,12 +14,12 @@ struct HomeView: View {
             FirstTabView(authViewModel: authViewModel)
                 .tabItem {
                     Label(NSLocalizedString("home", comment: "Home tab title"), systemImage: "house")
-                }.foregroundColor(.orange)
+                }
             
             SecondTabView(authViewModel: authViewModel)
                 .tabItem {
                     Label(NSLocalizedString("posts", comment: "Posts tab title"), systemImage: "list.bullet")
-                }.foregroundColor(.orange)
+                }
         }
     }
 }

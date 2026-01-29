@@ -35,3 +35,14 @@
 "Sports" = "Sports";
 "Science" = "Science";
 "offline_message" = "No internet connection. Showing offline data.";
+"full name is required" = "Full name is required";
+"email is required" = "Email is required";
+"invalid email format" = "Invalid email format";
+"phone is required" = "Phone is required";
+"phone number must be 11 digits" = "Phone number must be 11 digits";
+"phone must contain digits only" = "Phone must contain digits only";
+"password is required" = "Password is required";
+"password must be at least 6 characters" = "Password must be at least 6 characters";
+"all fields are required" = "All fields are required";
+"user not found" = "User not found";
+"incorrect phone or password" = "Incorrect phone or password";

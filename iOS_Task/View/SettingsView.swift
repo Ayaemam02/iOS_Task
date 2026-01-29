@@ -13,7 +13,6 @@ struct SettingsView: View {
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
-        NavigationView {
             VStack() {
                 VStack(alignment: .leading, spacing: 12) {
                     Text(NSLocalizedString("language", comment: "language"))
@@ -30,6 +29,7 @@ struct SettingsView: View {
                         .padding()
                         .background(Color(.systemGray6))
                         .cornerRadius(12)
+                        .foregroundColor(.black)
                     }
                 }
 
@@ -70,7 +70,5 @@ struct SettingsView: View {
 
                 }
             }
-
-        }
     }
 }

@@ -37,39 +37,39 @@ class AuthViewModel : ObservableObject {
     private func validation (fullName: String, email: String, phone: String, password: String) -> Bool {
         
         if fullName.isEmpty {
-            errorMessage = "full name is required"
+            errorMessage = NSLocalizedString("full name is required", comment: "full name is required")
             return false
         }
         
         if email.isEmpty {
-            errorMessage = "email is required"
+            errorMessage = NSLocalizedString("email is required", comment: "email is required")
             return false
         }
         let emailRegex = "[A-Z0-9a-z._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"
         if !NSPredicate(format: "SELF MATCHES %@", emailRegex).evaluate(with: email) {
-            errorMessage = "invalid email format"
+            errorMessage = NSLocalizedString("invalid email format", comment: "invalid email format")
             return false
         }
 
         if phone.isEmpty {
-            errorMessage = "phone is required"
+            errorMessage = NSLocalizedString("phone is required", comment: "phone is required")
             return false
         }
         if phone.count != 11 {
-            errorMessage = "phone number must be 11 digits"
+            errorMessage = NSLocalizedString("phone number must be 11 digits", comment: "phone number must be 11 digits")
             return false
         }
         if !CharacterSet.decimalDigits.isSuperset(of: CharacterSet(charactersIn: phone)) {
-            errorMessage = "phone must contain digits only"
+            errorMessage = NSLocalizedString("phone must contain digits only", comment: "phone must contain digits only")
             return false
         }
 
         if password.isEmpty {
-            errorMessage = "password is required"
+            errorMessage = NSLocalizedString("password is required", comment: "password is required")
             return false
         }
         if password.count < 6 {
-            errorMessage = "password must be 6 digits"
+            errorMessage = NSLocalizedString("password must be at least 6 characters", comment: "password must be at least 6 characters")
             return false
         }
         
@@ -85,18 +85,18 @@ class AuthViewModel : ObservableObject {
     func logIn (phone : String , password : String) {
         if phone.isEmpty || password.isEmpty {
             showAlert = true
-            alertMessage = "all fields are required"
+            alertMessage = NSLocalizedString("all fields are required", comment: "all fields are required")
             return
         }
         guard let savedUser = loadUserData() else {
             showAlert = true
-            alertMessage = "user not found"
+            alertMessage = NSLocalizedString("user not found", comment: "user not found")
             return
         }
         
         if savedUser.phone != phone || savedUser.password != password {
             showAlert = true
-            alertMessage = "incorrect phone or password"
+            alertMessage = NSLocalizedString("incorrect phone or password", comment: "incorrect phone or password")
             return
         }
         isLoggedIn = true 
@@ -118,8 +118,6 @@ class AuthViewModel : ObservableObject {
         let currentLanguage = UserDefaults.standard.stringArray(forKey: "AppleLanguages")?.first ?? "en"
         let newLanguage = currentLanguage == "ar" ? "en" : "ar"
         UserDefaults.standard.set([newLanguage], forKey: "AppleLanguages")
-        showAlert = true
-        alertMessage = "channge language"
         exit(0)
         }
     

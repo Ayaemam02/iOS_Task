@@ -34,3 +34,14 @@
 "Sports" = "الرياضة";
 "Science" = "العلوم";
 "offline_message" = "لا يوجد اتصال بالإنترنت، سوف يتم عرض بيانات محفوظة";
+"full name is required" = "الاسم الكامل مطلوب";
+"email is required" = "البريد الإلكتروني مطلوب";
+"invalid email format" = "تنسيق البريد الإلكتروني غير صالح";
+"phone is required" = "رقم الهاتف مطلوب";
+"phone number must be 11 digits" = "يجب أن يتكون رقم الهاتف من 11 رقمًا";
+"phone must contain digits only" = "يجب أن يحتوي رقم الهاتف على أرقام فقط";
+"password is required" = "كلمة المرور مطلوبة";
+"password must be at least 6 characters" = "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل";
+"all fields are required" = "جميع الحقول مطلوبة";
+"user not found" = "المستخدم غير موجود";
+"incorrect phone or password" = "رقم الهاتف أو كلمة المرور غير صحيحة";
